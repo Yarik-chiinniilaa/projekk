@@ -18,16 +18,10 @@
 Потрібен Node.js ≥ 20.
 
 ```bash
-npm install
-npm install --prefix client
-npm run dev          # API на http://localhost:3001
-npm run client       # інтерфейс на http://localhost:5173 (у другому терміналі)
+1. Завантажте `projekk-setup.exe` зі сторінки [Releases](https://github.com/Yarik-chiinniilaa/projekk/releases).
+2. Запустіть інсталятор. Node.js встановлювати окремо не потрібно.
+3. Відкрийте ярлик **projekk** — застосунок відкриється в браузері за адресою `http://127.0.0.1:3001`.
 ```
-
-Для одного сервера: `npm run build --prefix client`, потім `npm start` — Express віддасть і API, і інтерфейс.
-
-Змінні середовища: `PORT`, `DB_FILE`, `SESSION_SECRET` (секрет підпису сесій; інакше створюється файл
-`database/.session-secret`), `COOKIE_SECURE=1` (для HTTPS).
 
 ## База даних (SQLite, `database/rental.db`)
 
